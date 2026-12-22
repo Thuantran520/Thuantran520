@@ -2,12 +2,12 @@
 
 # Hi there, I'm Minh Thuan 👋
 
-**Software Engineer · Web & WebHID Developer**
+**Software Engineering Student @ NTTU · Backend · Automation · AI**
 
-Building clean, responsive web applications and browser-based hardware tools from Vietnam 🇻🇳
+From low-level systems & automation CLI tools to interactive 3D web experiences.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-takathuan.id.vn-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://takathuan.id.vn/)
-[![Email](https://img.shields.io/badge/Email-minhthuan.swe%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:minhthuan.swe@gmail.com)
+[![Email](https://img.shields.io/badge/Email-tranphanminhthuan2674%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tranphanminhthuan2674@gmail.com)
 ![Discord](https://img.shields.io/badge/Discord-thuantran1245-5865F2?style=flat-square&logo=discord&logoColor=white)
 [![GitHub](https://img.shields.io/badge/GitHub-Thuantran520-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Thuantran520)
 
@@ -17,36 +17,38 @@ Building clean, responsive web applications and browser-based hardware tools fro
 
 ### 🚀 About Me
 
-- 💻 Software Engineer focused on **TypeScript**, **React**, **JavaScript**, and modern frontend architecture.
-- 🌐 Personal website & projects: **[takathuan.id.vn](https://takathuan.id.vn/)**.
-- 🛠️ Interested in **WebHID** and open-source peripheral tooling, contributing to **[OpenMouse Project](https://github.com/OpenMouse-Project)**.
-- 📫 Reach me at **[minhthuan.swe@gmail.com](mailto:minhthuan.swe@gmail.com)** or on Discord: **`thuantran1245`**.
+- 🎓 3rd-year **Software Engineering** student at **Nguyen Tat Thanh University (NTTU)**, Ho Chi Minh City.
+- ⚙️ Focused on **Backend** systems, **Automation** tooling (Python / Rust), and **AI-integrated** applications.
+- 🌐 Interactive Win98 3D Portfolio: **[takathuan.id.vn](https://takathuan.id.vn/)**.
+- 📫 Reach me at **[tranphanminhthuan2674@gmail.com](mailto:tranphanminhthuan2674@gmail.com)** or on Discord: **`thuantran1245`**.
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/WebHID-00599C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="WebHID" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ---
 
 ### 📌 Featured Projects
 
-| Project | Description |
-| :--- | :--- |
-| **[Portfolio](https://takathuan.id.vn/)** | Personal portfolio showcasing web projects and engineering work. |
-| **[ScholarFlow](https://github.com/Thuantran520/ScholarFlow)** | Academic / research workflow web application built with JavaScript. |
-| **[website-mua-ve-xem-phim](https://github.com/Thuantran520/website-mua-ve-xem-phim)** | Movie ticket booking web application built with JavaScript. |
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| **[Windows 98 3D Portfolio](https://takathuan.id.vn/)** | `React 19 · Three.js · R3F` | Interactive 3D desk with a live Windows 98 OS inside the browser. |
+| **PC Shield** | `Rust · Networking · CLI` | Real-time network packet monitor & early ARP Spoofing detector. |
+| **Sync Schedule Tool** | `Python · CLI · Automation` | Automated CLI to sync class schedules from NTTU & VUS portals. |
+| **QuanLyKhachSan** | `C# · SQL` | Layered hotel room booking, customer, and invoicing system. |
+| **Android Student Planner** | `Flutter · Dart` | Mobile study planner and deadline tracker for students. |
 
 ---
 
