@@ -61,8 +61,6 @@ From low-level systems & automation CLI tools to interactive 3D web experiences.
 
 ---
 
-### 🍎 Bad Apple!! (ASCII Terminal)
-
 <div align="center">
-  <img src="./bad-apple.gif" alt="Bad Apple!! in ASCII Terminal" width="540" />
+  <img src="./bad-apple.gif" alt="Bad Apple!! in ASCII Terminal" />
 </div>
