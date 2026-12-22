@@ -8,6 +8,7 @@ Building clean, responsive web applications and browser-based hardware tools fro
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-takathuan.id.vn-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://takathuan.id.vn/)
 [![Email](https://img.shields.io/badge/Email-minhthuan.swe%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:minhthuan.swe@gmail.com)
+![Discord](https://img.shields.io/badge/Discord-thuantran1245-5865F2?style=flat-square&logo=discord&logoColor=white)
 [![GitHub](https://img.shields.io/badge/GitHub-Thuantran520-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Thuantran520)
 
 </div>
@@ -19,7 +20,7 @@ Building clean, responsive web applications and browser-based hardware tools fro
 - 💻 Software Engineer focused on **TypeScript**, **React**, **JavaScript**, and modern frontend architecture.
 - 🌐 Personal website & projects: **[takathuan.id.vn](https://takathuan.id.vn/)**.
 - 🛠️ Interested in **WebHID** and open-source peripheral tooling, contributing to **[OpenMouse Project](https://github.com/OpenMouse-Project)**.
-- 📫 Reach me at **[minhthuan.swe@gmail.com](mailto:minhthuan.swe@gmail.com)**.
+- 📫 Reach me at **[minhthuan.swe@gmail.com](mailto:minhthuan.swe@gmail.com)** or on Discord: **`thuantran1245`**.
 
 ---
 
