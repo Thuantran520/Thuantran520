@@ -62,5 +62,5 @@ From low-level systems & automation CLI tools to interactive 3D web experiences.
 ---
 
 <div align="center">
-  <img src="./bad-apple.gif" alt="Bad Apple!! in ASCII Terminal" />
+  <img src="./bad-apple-ascii.gif" alt="Bad Apple!! in ASCII Terminal" />
 </div>
