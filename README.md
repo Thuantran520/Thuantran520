@@ -58,3 +58,11 @@ From low-level systems & automation CLI tools to interactive 3D web experiences.
   <img src="https://github-readme-stats.vercel.app/api?username=Thuantran520&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thuantran520&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </div>
+
+---
+
+### 🍎 Bad Apple!! (ASCII Terminal)
+
+<div align="center">
+  <img src="./bad-apple.gif" alt="Bad Apple!! in ASCII Terminal" width="540" />
+</div>
